@@ -1,0 +1,400 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #fff;
+    display: flex;
+    position: sticky;
+    top: 0px;
+    justify-content: space-around;
+    height: 30px;
+    z-index: 100;
+}
+
+header nav ul {
+    display: flex;
+    flex-flow: row;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+header li {
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+}
+
+#items1 {
+    display: grid;
+    grid-template-columns: repeat(3, 356px);
+    grid-template-rows: repeat(2, 260px);
+    gap: 30px 24px;
+    grid-auto-flow: column;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.item-c {
+    grid-row: span 2;
+}
+
+.item h4,
+.price {
+    position: relative;
+    bottom: 180px;
+    z-index: 1;
+}
+
+.discount {
+    color: #fff;
+    background-color: #fdc657;
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+}
+
+.item-c p {
+    bottom: 500px;
+    left: 250px;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+}
+
+.Light h4 {
+    left: 50px;
+}
+
+.Light p {
+    left: 50px;
+}
+
+.Hand h4 {
+    left: 250px;
+}
+
+.Hand p {
+    left: 250px;
+}
+
+.Women h4 {
+    left: 230px;
+}
+
+.Women p {
+    left: 230px;
+}
+
+.Wake h4 {
+    left: 50px;
+}
+
+.Wake p {
+    left: 50px;
+}
+
+.Wake .discount {
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    bottom: 320px;
+    left: 250px;
+}
+
+#items1 img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.item:hover h4 {
+    color: #fdc657;
+    transition: color 0.4s ease;
+}
+
+.item:hover img {
+    transform: scale(1.1);
+}
+
+.item-c:hover img {
+    transform: scale(1.1);
+}
+
+.item,
+.item-c {
+    overflow: hidden;
+}
+
+header li a:hover {
+    color: #fdc657;
+    transition: color 0.4s ease;
+}
+
+#Features {
+    display: grid;
+    grid-template-columns: 350px repeat(2, 353px);
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0;
+    border: 1px solid #e7e7e7;
+    max-width: 1360px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.product a {
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease;
+}
+
+.product a:hover {
+    color: #fdc657;
+}
+
+#text-Features {
+    align-self: center;
+}
+
+#text-Features h2 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0 0 30px;
+}
+
+#text-Features p {
+    color: #555;
+    margin: 0 0 40px;
+}
+
+#text-Features a {
+    display: inline-block;
+    padding: 15px;
+    color: white;
+    background-color: #fdc657;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+#text-Features a:hover {
+    color: #fdc657;
+    background-color: black;
+}
+
+#Features img {
+    display: block;
+    height: 432px;
+    width: 100%;
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heart {
+    font-size: 20px;
+}
+
+.product p {
+    margin-top: 10px;
+    font-weight: 700;
+    color: #666;
+}
+
+.dots {
+    grid-column: 2 / 4;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ddd;
+}
+
+.dots span.active {
+    background: black;
+}
+
+#Newsletter {
+    display: flex;
+    justify-content: center;
+    max-width: 1116px;
+    margin: 50px auto 0;
+    padding: 70px 20px;
+    background: url("https://htmldemo.net/trio/trio/assets/img/extra/newsletter-bg.jpg") center / cover no-repeat;
+}
+
+.newsletter-box {
+    width: 546px;
+    max-width: 100%;
+}
+
+#Newsletter h2 {
+    font-size: 40px;
+    font-weight: 400;
+    position: relative;
+}
+
+#Newsletter input {
+    position: relative;
+    padding: 20px;
+    margin: 0;
+    border: none;
+}
+
+#Newsletter button {
+    position: relative;
+    padding: 20px;
+    margin: 0;
+    background-color: #fdc657;
+    color: white;
+    border: none;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+
+#Newsletter button:hover {
+    background-color: black;
+}
+
+#Products {
+    width: 1116px;
+    max-width: 100%;
+    margin: 50px auto 0;
+}
+
+.products-text h2 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+
+.products-text {
+    font-size: 12px;
+    color: #555;
+    margin: 0 0 40px;
+}
+
+.Products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.Products img {
+    display: block;
+    width: 100%;
+}
+
+.View_more_products {
+    display: block;
+    margin-top: 30px;
+    height: 50px;
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.4s ease;
+}
+
+.View_more_products:hover {
+    background-color: #fdc657;
+}
+
+#item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    max-width: 1360px;
+    height: 600px;
+    margin: 28px auto 0;
+    padding-left: 122px;
+    background: #f6f6f6 url("https://htmldemo.net/trio/trio/assets/img/shop-slider/shop-slide-1.jpg") center / cover no-repeat;
+}
+
+.slide-text h2 {
+    font-size: 40px;
+    font-weight: 600;
+    margin: 0 0 15px;
+}
+
+.slide-text p {
+    font-size: 16px;
+    font-weight: 700;
+    color: #666;
+    margin: 0 0 30px;
+}
+
+.slide-text a {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fdc657;
+    transition: color 0.4s ease;
+}
+
+.slide-text a:hover {
+    color: black;
+}
+
+#item .dots {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    padding: 50px 100px;
+}
+
+footer a {
+    color: black;
+    text-decoration: none;
+    transition: color 0.4s ease;
+}
+
+footer a:hover {
+    color: #fdc657;
+}
+
+.copyright {
+    margin: 0;
+    font-size: 14px;
+}
+
+.mail {
+    font-size: 24px;
+}
+
+.social {
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
